@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Indian Recipe Book</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>🍛 Indian Recipe Book</h1>
+</header>
+<div class="container">
+<button class="add-recipe-btn" onclick="openModal()">➕ Add New Recipe</button>
+<div class="recipe-grid" id="recipeGrid"></div>
+</div>
+
+
+<!-- Modal -->
+<div class="modal" id="recipeModal">
+<div class="modal-content">
+<button class="close-btn" onclick="closeModal()">✖</button>
+<h2>Add Recipe</h2>
+<input type="text" id="recipeName" placeholder="Recipe Name" required>
+<textarea id="recipeIngredients" rows="4" placeholder="Ingredients (comma separated)"></textarea>
+<textarea id="recipeInstructions" rows="4" placeholder="Instructions"></textarea>
+<button class="save-btn" onclick="saveRecipe()">Save Recipe</button>
+</div>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
